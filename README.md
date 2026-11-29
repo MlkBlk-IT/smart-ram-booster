@@ -1,5 +1,7 @@
 # Smart RAM Booster
 
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/smart-ram-booster/main/docs/mlkblk-banner-v5.svg" width="100%" alt="smart-ram-booster — MLKBLK" /></p>
+
 > **Part of the [MLKBLK-IT ecosystem](https://github.com/MlkBlk-IT)** — local-first AI infrastructure,
 > CPU-only, documented honestly.
 >
@@ -17,6 +19,16 @@ Aucune donnée fictive : tout ce qui est affiché est mesuré sur la machine.
 
 **Auteur** : Malik Belkacemi — [@MlkBlk-IT](https://github.com/MlkBlk-IT)
 **Licence** : Tous droits réservés — voir [LICENSE](LICENSE).
+
+## Nouveautés — 2026-11-28 — Hygiène du dépôt et visuels unifiés
+
+| Type | Changement | Preuve |
+|---|---|---|
+| 🔐 sécurité | Scan de secrets sur tout l'historique | gitleaks 8.30.1 · toutes les branches · 0 résultat |
+| 🧹 confidentialité | Historique git assaini : identité d'auteur → noreply GitHub ; détails réseau locaux masqués | vérifié sur clone neuf : 0 occurrence |
+| 🛡️ durcissement | Secret scanning GitHub + push protection activés | paramètres du dépôt |
+| 🎨 visuels | Bannière MLKBLK v5 unifiée (même design system que le profil) | `docs/mlkblk-banner-v5.svg` |
+| ⚠️ note | Les SHA des commits ont changé (réécriture d'historique) — re-cloner ou `git fetch && git reset --hard origin/<branche>` | — |
 
 ## Nouveautés — 2026-11-01
 
