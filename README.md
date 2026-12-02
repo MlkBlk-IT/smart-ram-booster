@@ -8,6 +8,14 @@ Optimiseur de mémoire vive pour **Windows 11** — moteur natif C# + interface 
 
 Aucune donnée fictive : tout ce qui est affiché est mesuré sur la machine.
 
+## What's new — 2026-12-02 — Native C# engine & portfolio sync
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🎨 ecosystem | Unified profile-hosted MLKBLK banner v5 + MLKBLK-IT ecosystem cross-link | commit `f02093e` (2026-11-30) |
+| 🔐 hygiene | Full-history secret scan (gitleaks, 0 findings) & noreply author identity | commit `a4be736` (2026-11-28) |
+| 🔄 sync | Portfolio-wide timestamp & status synchronization | 2026-12-02 |
+
 ![Logo](docs/logo.png)
 
 **Auteur** : Malik Belkacemi — [@MlkBlk-IT](https://github.com/MlkBlk-IT)
